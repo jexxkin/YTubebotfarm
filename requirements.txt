@@ -1,0 +1,24 @@
+# ============================================================
+# Dependências do projeto (pipeline principal + pasta downloader/)
+# Instale com:  pip install -r requirements.txt
+#
+# ffmpeg/ffprobe NÃO estão aqui — não são pacotes Python. Precisam ser
+# instalados no sistema e estar no PATH:
+#   - Windows: https://ffmpeg.org/download.html (ou "choco install ffmpeg")
+#   - Linux:   sudo apt install ffmpeg
+#   - Mac:     brew install ffmpeg
+# ============================================================
+
+# ---- downloader/kwai.py ----
+requests>=2.31
+beautifulsoup4>=4.12
+
+# ---- downloader/instagram.py, twitter.py, tiktok.py ----
+yt-dlp>=2024.8.6
+
+# ---- kwai_pipeline.py: transcrição (etapa 3) ----
+faster-whisper>=1.0.0
+
+# ---- kwai_pipeline.py: marca d'água / título / máscara (etapa 4) ----
+pillow>=10.0
+pilmoji>=2.0.4
